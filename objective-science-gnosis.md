@@ -28,7 +28,7 @@ Gnosis then, is not a rival *objective* claim competing with science. It is know
 
 This trajectory was initiated in 1997 at the Rothko Chapel, where I encountered Lex Hixon’s *Atom from the Sun of Knowledge*. Returning daily to sit in contemplation with its opening prayer — an affirmation of Ibn 'Arabi’s *Wahdat al-Wujud* (the Unity of Being) — I anchored my silent mantra, *La ilaha illallah*, in its central invocation: "May we be guided through every experience along the direct path of love that leads from the human heart into the divine heart." Each time I sat with this prayer, my breathing was completely taken over — air came rushing in and out beyond my conscious control, leaving me suspended as if on a magic carpet. Though I questioned at the time whether it was of God or something else, the experience felt so undeniably extraordinary and deeply good that there was no way I wasn't coming back to do it again the next day — initiating years of profound internal integration.
 
-See also: [My First Return HOME: Stumbling Upon the Sufi Path](https://darkhorseministries.com/https://darkhorseministeries.com/return-home-sufi.html)
+See also: [My First Return HOME: Stumbling Upon the Sufi Path](https://darkhorseministries.com/return-home-sufi.html)
 
 
 **​3b. Opening of the Heart Chakra (Halloween 2005)**
