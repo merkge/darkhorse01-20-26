@@ -59,9 +59,11 @@ That same year, I caught my mind under a repetitive mental spell (an inner voice
 See also: [I Am Coming Back to Kriya Yoga](/i-am-coming-back-to-kriya-yoga.html)
 
 
-​Conclusion (Dismantling Kant)
+### Conclusion (Dismantling Kant)
 
-This exposes the ultimate blind spot of standard empiricism: it assumes that objective reality exists only "out there" in the physical world, treating the interior mind as a mere subjective shadow. But when the rational ego is bypassed — whether through ideomotor dynamics, past-memory retrieval, or direct spiritual illumination — the infinite inner world reveals itself. The sacred stories and revelations across all holy books are not merely ancient history; they are timeless dynamics actively repeating within the deepest strata of our shared consciousness. Direct gnosis is not an imagined projection but knowing prior to the subject/object division, a lived encounter with the infinite reality dwelling within us all.
+This exposes the ultimate blind spot of standard empiricism: it assumes that objective reality exists only "out there" in the physical world, treating the interior mind as a mere subjective shadow. But when the rational ego is bypassed — whether through ideomotor dynamics, past-memory retrieval, or direct spiritual illumination — the infinite inner world reveals itself. The sacred stories and revelations across all holy books are not merely ancient history; they are timeless dynamics actively repeating within the deepest strata of our shared consciousness. 
+
+Gnosis is not an illusory projection, but direct knowing, prior to the subject/object division, - "deeper than the level of the Fall in man" (Schuon) - a lived realization that the infinite reality dwelling within us all, is not other than ourselves.
 
 Peace, Love & Gnosis,
 DarkHorse 
