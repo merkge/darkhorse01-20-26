@@ -18,7 +18,7 @@ So what I am sharing is that I had become a Universalist, who understands that t
 
 On ​Halloween 2005: I intuitively experienced the complete opening of my spiritual heart. Within days, I experienced a quantum leap in my ability to comprehend the Collected Works of Jung, jumping from a page every half-hour to devouring up to ten pages an hour. I therefore experientially confirmed that the seat of gnosis in the human being is not the brain, but rather the intellective intuition within the spiritual heart/Intellect --- also known as the nous or logos --- which according to Meister Eckhart participates in the uncreated light.
 
-See also: [A PENTECOSTAL BAPTISM OF FIRE!](https://darkhorseministries.com/pentecostal-baptism-of-fire.html)
+See also: [The Opening of the Spiritual Heart](https://darkhorseministries.com/heart-opening.html)
 
 
 ​Then in February 2006: I experienced an uninvited and unexpected baptism in the Holy Spirit --- so God literally showed up and and brought me back to Christianity — anointing me with the Spirit that is teaching me and will continue to teach me all things. Whenever I would meditate afterwards, a tightly-wrapping vortex of this effulgent, uncreated light --- the nous, the eye or window of the soul in hesychast Christianity --- would build up in the center of my chest within thirty seconds. 
