@@ -66,6 +66,7 @@ This exposes the ultimate blind spot of standard empiricism: it assumes that obj
 Gnosis is not an illusory projection, but direct knowing, prior to the subject/object division, - "deeper than the level of the Fall in man" (Schuon) - a lived realization that the infinite reality dwelling within us all, is not other than ourselves.
 
 Peace, Love & Gnosis,
+
 DarkHorse 
 
 © 2026 DarkHorse Ministries
