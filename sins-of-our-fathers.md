@@ -30,11 +30,11 @@ So, somehow 'Healing the Sins of Our Fathers' became, for me:'
 
 Can we heal the 'souls' of our fathers?
 
-For the eternal soul, see also: [Laughing All the Way to the Church](/calling.html) 
+For the eternal soul, see also: [Laughing All the Way to the Church](https://darkhorseministries.com/calling.html) 
 
-For being w God in Pre-eternity, see also: [Before Abraham Was, I AM](/before-abe-was-i-am.html)
+For being w God in Pre-eternity, see also: [Before Abraham Was, I AM](https://darkhorseministries.com/before-abe-was-i-am.html)
 
-For my previous incarnation, see also: ["I Am Coming Back to Kriya Yoga"](/i-am-coming-back-to-kriya-yoga.html)  
+For my previous incarnation, see also: ["I Am Coming Back to Kriya Yoga"](https://darkhorseministries.com/i-am-coming-back-to-kriya-yoga.html)  
 
 Peace, Love & Gnosis,
 
