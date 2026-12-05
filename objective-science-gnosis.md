@@ -20,6 +20,8 @@ The subjective/objective distinction is not a fundamental feature of knowing, bu
 
 My claim removes that last assumption. If gnosis is direct knowing, then it is not subjective, because it isn't a private opinion or a mood. Neither is it objective, because it isn't a detached observer's view of an object. Rather, it is knowing in which the knower/known division has not yet opened up. The two terms are therefore not wrong, but they are derivative. They describe how knowing looks after discursive reason has divided it.
 
+Therefore, the distinction between objective and subjective knowledge is itself a construction of discursive reason: gnosis is knowing prior to that division, in which knower and known are not separate.
+
 ​ 3. The Origin (1997 - Rothko Chapel & The Affirmation of Unity)
 
 This trajectory was initiated in 1997 at the Rothko Chapel, where I encountered Lex Hixon’s Atom from the Sun of Knowledge. Returning daily to sit in contemplation with its opening prayer—an affirmation of Ibn 'Arabi’s Wahdat al-Wujud (the Unity of Being)—I anchored my silent mantra, La ilaha illallah, in its central invocation: "May we be guided through every experience along the direct path of love that leads from the human heart into the divine heart." Each time I sat with this prayer, my breathing was completely taken over—air came rushing in and out beyond my conscious control, leaving me suspended as if on a magic carpet. Though I questioned at the time whether it was of God or something else, the experience felt so undeniably extraordinary and deeply good that there was no way I wasn't coming back to do it again the next day—initiating years of profound internal integration.
